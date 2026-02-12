@@ -56,33 +56,33 @@
         <release>8</release>
 
         <!-- Kafka and it's dependencies MUST reflect what the Kafka version uses -->
-        <version.kafka>2.3.1</version.kafka>
+        <version.kafka>3.9.1</version.kafka>
         <version.kafka.scala>2.12</version.kafka.scala>
         <version.curator>4.2.0</version.curator>
-        <version.zookeeper>3.4.14</version.zookeeper>
-        <version.jackson>2.10.0</version.jackson>
+        <version.zookeeper>3.8.4</version.zookeeper>
+        <version.jackson>2.15.0</version.jackson>
         <version.org.slf4j>1.7.26</version.org.slf4j>
         <version.log4j>1.2.17</version.log4j>
         <!-- check new release version at https://github.com/confluentinc/schema-registry/releases -->
         <version.confluent.platform>5.3.1</version.confluent.platform>
 
         <!-- Databases -->
-        <version.postgresql.driver>42.2.8</version.postgresql.driver>
+        <version.postgresql.driver>42.3.9</version.postgresql.driver>
         <version.mysql.server>5.7</version.mysql.server>
         <version.mysql.driver>8.0.16</version.mysql.driver>
         <version.mysql.binlog>0.19.1</version.mysql.binlog>
         <version.mongo.server>3.6</version.mongo.server>
-        <version.mongo.driver>3.11.1</version.mongo.driver>
+        <version.mongo.driver>3.11.3</version.mongo.driver>
         <version.sqlserver.driver>7.2.2.jre8</version.sqlserver.driver>
 
         <!-- Connectors -->
-        <version.com.google.protobuf>3.8.0</version.com.google.protobuf>
+        <version.com.google.protobuf>3.25.5</version.com.google.protobuf>
 
         <!-- ANTLR -->
         <antlr.version>4.7.2</antlr.version>
 
         <!-- Testing -->
-        <version.junit>4.12</version.junit>
+        <version.junit>4.13.1</version.junit>
         <version.fest>1.4</version.fest>
         <version.jmh>1.21</version.jmh>
         <version.mockito>3.0.0</version.mockito>
